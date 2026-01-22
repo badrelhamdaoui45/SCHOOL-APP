@@ -1,0 +1,8 @@
+
+{
+  "name": "EduManage Pro - School Management Suite",
+  "description": "A comprehensive school management platform for administration, teachers, and students to manage timetables, grades, and academic records.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
